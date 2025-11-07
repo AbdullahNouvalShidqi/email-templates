@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Application Access Unshare</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+      body {
+        font-family: "Poppins", Arial, sans-serif;
+      }
+    </style>
+  </head>
+  <body
+    style="
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      gap: 2rem;
+      padding: 1.5rem 2.75rem;
+      margin: 0;
+      font-family: 'Poppins', Arial, sans-serif;
+      background-color: #ffffff;
+    "
+  >
+    <div style="display: flex; flex-direction: column; align-items: center; width: 100%">
+      <!-- Header -->
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 1.5rem">
+        <img style="height: 132px; width: 171.86013793945312px" src="../assets/telkom-image.png" alt="" />
+        <div style="position: relative">
+          <img style="width: 590px" src="../assets/title-background.png" alt="" />
+          <div
+            style="
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              width: 100%;
+              position: absolute;
+              top: 50%;
+              left: 50%;
+              transform: translate(-50%, -50%);
+              font-size: 32px;
+              line-height: 40px;
+              font-weight: bold;
+              color: #e42313;
+            "
+          >
+            Application Access Unshare
+          </div>
+        </div>
+      </div>
+      <!-- Content -->
+      <div style="display: flex; flex-direction: column; width: 588px; gap: 12px">
+        <div
+          style="
+            font-size: 16px;
+            line-height: 24px;
+            font-weight: 600;
+            color: #202122;
+            margin-top: 32px;
+            margin-bottom: 20px;
+          "
+        >
+          Hello Sinug Dev,
+        </div>
+        <div style="font-size: 14px; line-height: 20px; color: #202122">
+          User
+          <span style="font-weight: 600; font-style: italic">${originator.name}</span>
+          revoked your permission for the application
+          <span style="font-weight: 600; font-style: italic">${application.name}</span>.
+        </div>
+        <div style="display: flex; flex-direction: column">
+          <div style="font-size: 14px; line-height: 20px; color: #202122; margin-top: 20px">Best Regards,</div>
+          <div style="font-size: 14px; line-height: 20px; color: #202122; font-weight: 600">
+            Telkom Developer Portal Team
+          </div>
+        </div>
+        <div style="font-size: 12px; line-height: 16px; font-style: italic; color: #636668; margin-top: 12px">
+          This is a system generated email. Do not reply to this email.
+        </div>
+      </div>
+    </div>
+    <!-- Footer -->
+    <div
+      style="
+        border-top: 1px #d9d9d9 solid;
+        width: 588px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 0.75rem;
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+      "
+    >
+      <div style="font-size: 0.75rem; line-height: 1rem">© 2025 myaxel telkom.co.id. All rights reserved.</div>
+      <div style="font-size: 0.75rem; line-height: 1rem">If you have question, visit our contact page.</div>
+    </div>
+  </body>
+</html>
