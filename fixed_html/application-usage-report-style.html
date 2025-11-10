@@ -3,189 +3,272 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Application usage report</title>
+    <title>Application Usage Report</title>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <style>
-      @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
       body {
         font-family: "Poppins", Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #ffffff;
       }
     </style>
   </head>
-  <body
-    style="
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      align-items: center;
-      gap: 2rem;
-      padding: 1.5rem 2.75rem;
-      margin: 0;
-      font-family: 'Poppins', Arial, sans-serif;
-      background-color: #ffffff;
-    "
-  >
-    <div style="display: flex; flex-direction: column; align-items: center; width: 100%">
-      <!-- Header -->
-      <div style="display: flex; flex-direction: column; align-items: center; gap: 1.5rem">
-        <img style="height: 132px; width: 171.86013793945312px" src="../assets/telkom-image.png" alt="" />
-        <div style="position: relative">
-          <img style="width: 590px" src="../assets/title-background.png" alt="" />
-          <div
+  <body style="font-family: 'Poppins', Arial, sans-serif; background-color: #ffffff; margin: 0; padding: 24px 44px">
+    <table
+      align="center"
+      border="0"
+      cellpadding="0"
+      cellspacing="0"
+      width="100%"
+      style="max-width: 640px; text-align: center"
+    >
+      <tr>
+        <td>
+          <!-- Header -->
+          <table border="0" cellpadding="0" cellspacing="0" width="100%" style="text-align: center">
+            <tr>
+              <td align="center" style="padding-bottom: 24px">
+                <img
+                  src="../assets/telkom-image.png"
+                  alt="Telkom Logo"
+                  style="display: block; height: 132px; width: 172px"
+                />
+              </td>
+            </tr>
+
+            <tr>
+              <td align="center" style="position: relative">
+                <table border="0" cellpadding="0" cellspacing="0" width="590" style="position: relative">
+                  <tr>
+                    <td style="position: relative; text-align: center">
+                      <img
+                        src="../assets/title-background.png"
+                        alt="Title Background"
+                        width="590"
+                        style="display: block"
+                      />
+                      <div
+                        style="
+                          width: 100%;
+                          position: absolute;
+                          top: 50%;
+                          left: 50%;
+                          transform: translate(-50%, -50%);
+                          font-size: 32px;
+                          line-height: 40px;
+                          font-weight: bold;
+                          color: #e42313;
+                          text-align: center;
+                        "
+                      >
+                        Application Usage Report
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+
+          <!-- Content -->
+          <table
+            border="0"
+            cellpadding="0"
+            cellspacing="0"
+            width="100%"
+            style="max-width: 590px; margin: 0 auto; text-align: left"
+          >
+            <tr>
+              <td
+                style="
+                  font-size: 16px;
+                  line-height: 24px;
+                  font-weight: 600;
+                  color: #202122;
+                  padding-top: 32px;
+                  padding-bottom: 20px;
+                "
+              >
+                Hello Sinug Dev,
+              </td>
+            </tr>
+
+            <tr>
+              <td style="font-size: 14px; line-height: 20px; color: #202122; padding-bottom: 8px">
+                Your application usage summary for the portal instance,
+                <span style="font-weight: 600; font-style: italic">${property["url"]}</span>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="font-size: 14px; line-height: 20px; color: #202122; padding-bottom: 8px">
+                Usage period:
+                <span style="font-weight: 600; font-style: italic">${analytics.from}</span>
+                to
+                <span style="font-weight: 600; font-style: italic">${analytics.to}</span>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="font-size: 14px; line-height: 20px; color: #202122; padding-bottom: 12px">
+                Please find the summary of your application usage in the below table.
+              </td>
+            </tr>
+
+            <!-- Summary Table -->
+            <tr>
+              <td>
+                <table
+                  border="0"
+                  cellpadding="0"
+                  cellspacing="0"
+                  width="100%"
+                  style="
+                    table-layout: auto;
+                    border: 1px solid #eaecf0;
+                    text-align: left;
+                    border-radius: 8px;
+                    border-collapse: separate;
+                    border-spacing: 0;
+                    font-size: 12px;
+                    line-height: 16px;
+                    color: #202122;
+                    margin-bottom: 20px;
+                  "
+                >
+                  <thead style="background-color: #fcfcfd; font-weight: 600">
+                    <tr>
+                      <th style="border-bottom: 1px solid #eaecf0; padding: 8px 12px; border-top-left-radius: 8px">
+                        No
+                      </th>
+                      <th style="border-bottom: 1px solid #eaecf0; padding: 8px 12px">Name</th>
+                      <th style="border-bottom: 1px solid #eaecf0; padding: 8px 12px; border-top-right-radius: 8px">
+                        Usage
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td style="border-top: 1px solid #eaecf0; padding: 8px 12px">1</td>
+                      <td style="border-top: 1px solid #eaecf0; padding: 8px 12px">${app.name}</td>
+                      <td style="border-top: 1px solid #eaecf0; padding: 8px 12px">${app.usage}</td>
+                    </tr>
+                    <tr>
+                      <td style="border-top: 1px solid #eaecf0; padding: 8px 12px">2</td>
+                      <td style="border-top: 1px solid #eaecf0; padding: 8px 12px">${app.name}</td>
+                      <td style="border-top: 1px solid #eaecf0; padding: 8px 12px">${app.usage}</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </td>
+            </tr>
+
+            <!-- Detail Section -->
+            <tr>
+              <td style="font-size: 14px; line-height: 20px; color: #202122; padding-bottom: 8px">
+                Your application usage detail
+              </td>
+            </tr>
+            <tr>
+              <td style="font-size: 14px; line-height: 20px; color: #202122; padding-bottom: 12px">
+                <#list application.apps as app> Please find the detailed usage of application :
+                <span style="font-weight: 600; font-style: italic">${app.name}</span>
+                <#list app.apis as api>
+              </td>
+            </tr>
+
+            <!-- Detailed Table -->
+            <tr>
+              <td>
+                <table
+                  border="0"
+                  cellpadding="0"
+                  cellspacing="0"
+                  width="100%"
+                  style="
+                    border-collapse: separate;
+                    border-spacing: 0;
+                    text-align: left;
+                    font-size: 12px;
+                    color: #202122;
+                    border: 1px solid #eaecf0;
+                    border-radius: 8px;
+                    margin-bottom: 20px;
+                  "
+                >
+                  <thead style="background-color: #fcfcfd; font-weight: 600">
+                    <tr>
+                      <th style="border-bottom: 1px solid #eaecf0; padding: 8px 12px; border-top-left-radius: 8px">
+                        No
+                      </th>
+                      <th style="border-bottom: 1px solid #eaecf0; padding: 8px 12px">Name</th>
+                      <th style="border-bottom: 1px solid #eaecf0; padding: 8px 12px; border-top-right-radius: 8px">
+                        Usage
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td style="border-top: 1px solid #eaecf0; padding: 8px 12px">1</td>
+                      <td style="border-top: 1px solid #eaecf0; padding: 8px 12px">${app.name}</td>
+                      <td style="border-top: 1px solid #eaecf0; padding: 8px 12px">${app.usage}</td>
+                    </tr>
+                    <tr>
+                      <td style="border-top: 1px solid #eaecf0; padding: 8px 12px">2</td>
+                      <td style="border-top: 1px solid #eaecf0; padding: 8px 12px">${app.name}</td>
+                      <td style="border-top: 1px solid #eaecf0; padding: 8px 12px">${app.usage}</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </td>
+            </tr>
+
+            <!-- Signature -->
+            <tr>
+              <td style="font-size: 14px; line-height: 20px; color: #202122; padding-top: 20px">Best Regards,</td>
+            </tr>
+            <tr>
+              <td style="font-size: 14px; line-height: 20px; color: #202122; font-weight: 600">
+                Telkom Developer Portal Team
+              </td>
+            </tr>
+            <tr>
+              <td style="font-size: 12px; line-height: 16px; font-style: italic; color: #636668; padding-top: 12px">
+                This is a system generated email. Do not reply to this email.
+              </td>
+            </tr>
+          </table>
+
+          <!-- Footer -->
+          <table
+            cellpadding="0"
+            cellspacing="0"
+            role="presentation"
             style="
-              display: flex;
-              align-items: center;
-              justify-content: center;
-              width: 100%;
-              position: absolute;
-              top: 50%;
-              left: 50%;
-              transform: translate(-50%, -50%);
-              font-size: 32px;
-              line-height: 40px;
-              font-weight: bold;
-              color: #e42313;
+              width: 588px;
+              border-top: 1px solid #d9d9d9;
+              margin-top: 32px;
+              padding-top: 16px;
+              padding-bottom: 16px;
+              text-align: center;
+              margin-left: auto;
+              margin-right: auto;
             "
           >
-            Application Usage Report
-          </div>
-        </div>
-      </div>
-      <!-- Content -->
-      <div style="display: flex; flex-direction: column; width: 588px; gap: 12px">
-        <div
-          style="
-            font-size: 16px;
-            line-height: 24px;
-            font-weight: 600;
-            color: #202122;
-            margin-top: 32px;
-            margin-bottom: 20px;
-          "
-        >
-          Hello Sinug Dev,
-        </div>
-        <div style="font-size: 14px; line-height: 20px; color: #202122">
-          Your application usage summary for the portal instance,
-          <span style="font-weight: 600; font-style: italic">${property["url"]}</span>
-        </div>
-        <div style="font-size: 14px; line-height: 20px; color: #202122">
-          Usage period: <span style="font-weight: 600; font-style: italic">${analytics.from}</span> to
-          <span style="font-weight: 600; font-style: italic">${analytics.to}</span>
-        </div>
-        <div style="font-size: 14px; line-height: 20px; color: #202122">
-          Please find the summary of your application usage in the below table. . <#list application.apps as app>
-        </div>
-        <table
-          style="
-            table-layout: auto;
-            border: 1px solid #eaecf0;
-            width: 100%;
-            text-align: left;
-            border-radius: 8px;
-            border-collapse: separate;
-            border-spacing: 0;
-            overflow: hidden;
-            font-size: 12px;
-            line-height: 16px;
-            color: #202122;
-          "
-        >
-          <thead style="background-color: #fcfcfd; font-weight: 600">
             <tr>
-              <th style="border-bottom: 1px solid #eaecf0; padding: 8px 12px; border-top-left-radius: 8px">No</th>
-              <th style="border-bottom: 1px solid #eaecf0; padding: 8px 12px">Name</th>
-              <th style="border-bottom: 1px solid #eaecf0; padding: 8px 12px; border-top-right-radius: 8px">Usage</th>
-            </tr>
-          </thead>
-
-          <tbody>
-            <tr>
-              <td style="border-top: 1px solid #eaecf0; padding: 8px 12px; border-bottom-left-radius: 8px">1</td>
-              <td style="border-top: 1px solid #eaecf0; padding: 8px 12px">${app.name}</td>
-              <td style="border-top: 1px solid #eaecf0; padding: 8px 12px; border-bottom-right-radius: 8px">
-                ${app.usage}
+              <td style="font-size: 12px; line-height: 16px; color: #202122">
+                © 2025 myaxel telkom.co.id. All rights reserved.
               </td>
             </tr>
             <tr>
-              <td style="border-top: 1px solid #eaecf0; padding: 8px 12px; border-bottom-left-radius: 8px">2</td>
-              <td style="border-top: 1px solid #eaecf0; padding: 8px 12px">${app.name}</td>
-              <td style="border-top: 1px solid #eaecf0; padding: 8px 12px; border-bottom-right-radius: 8px">
-                ${app.usage}
+              <td style="font-size: 12px; line-height: 16px; color: #202122">
+                If you have question, visit our contact page.
               </td>
             </tr>
-          </tbody>
-        </table>
-        <div style="font-size: 14px; line-height: 20px; color: #202122">Your application usage detail</div>
-        <div style="font-size: 14px; line-height: 20px; color: #202122">
-          <#list application.apps as app> Please find the detailed usage of application :
-          <span style="font-weight: 600; font-style: italic">${app.name}</span> <#list app.apis as api>
-        </div>
-        <table
-          style="
-            border-collapse: separate;
-            border-spacing: 0;
-            width: 100%;
-            text-align: left;
-            font-size: 12px;
-            color: #202122;
-            border: 1px solid #eaecf0;
-            border-radius: 8px;
-            overflow: hidden;
-          "
-        >
-          <thead style="background-color: #fcfcfd; font-weight: 600">
-            <tr>
-              <th style="border-bottom: 1px solid #eaecf0; padding: 8px 12px; border-top-left-radius: 8px">No</th>
-              <th style="border-bottom: 1px solid #eaecf0; padding: 8px 12px">Name</th>
-              <th style="border-bottom: 1px solid #eaecf0; padding: 8px 12px; border-top-right-radius: 8px">Usage</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td style="border-top: 1px solid #eaecf0; padding: 8px 12px; border-bottom-left-radius: 8px">1</td>
-              <td style="border-top: 1px solid #eaecf0; padding: 8px 12px">${app.name}</td>
-              <td style="border-top: 1px solid #eaecf0; padding: 8px 12px; border-bottom-right-radius: 8px">
-                ${app.usage}
-              </td>
-            </tr>
-            <tr>
-              <td style="border-top: 1px solid #eaecf0; padding: 8px 12px; border-bottom-left-radius: 8px">2</td>
-              <td style="border-top: 1px solid #eaecf0; padding: 8px 12px">${app.name}</td>
-              <td style="border-top: 1px solid #eaecf0; padding: 8px 12px; border-bottom-right-radius: 8px">
-                ${app.usage}
-              </td>
-            </tr>
-          </tbody>
-        </table>
-
-        <div style="display: flex; flex-direction: column">
-          <div style="font-size: 14px; line-height: 20px; color: #202122; margin-top: 20px">Best Regards,</div>
-          <div style="font-size: 14px; line-height: 20px; color: #202122; font-weight: 600">
-            Telkom Developer Portal Team
-          </div>
-        </div>
-        <div style="font-size: 12px; line-height: 16px; font-style: italic; color: #636668; margin-top: 12px">
-          This is a system generated email. Do not reply to this email.
-        </div>
-      </div>
-    </div>
-    <!-- Footer -->
-    <div
-      style="
-        border-top: 1px #d9d9d9 solid;
-        width: 588px;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        gap: 0.75rem;
-        padding-top: 1rem;
-        padding-bottom: 1rem;
-      "
-    >
-      <div style="font-size: 0.75rem; line-height: 1rem">© 2025 myaxel telkom.co.id. All rights reserved.</div>
-      <div style="font-size: 0.75rem; line-height: 1rem">If you have question, visit our contact page.</div>
-    </div>
+          </table>
+        </td>
+      </tr>
+    </table>
   </body>
 </html>
